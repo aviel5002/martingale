@@ -1,0 +1,10 @@
+node_modules/
+.env
+server/.env
+client/.env
+dist/
+server/data/db.json
+server/.wwebjs_auth/
+server/.wwebjs_cache/
+*.log
+.DS_Store
